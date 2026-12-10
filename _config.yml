@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll): https://appgx.github.io/overcurrent-site/
+title: Overcurrent
+description: A power grid that grows faster than it burns.
+theme: minima
+permalink: pretty
+lang: en
+header_pages:
+  - privacy.md
+  - support.md
